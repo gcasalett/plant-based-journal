@@ -47,7 +47,7 @@ RUN apk add --no-cache dumb-init
 
 # Set production environment variables
 ENV NODE_ENV=production
-ENV PORT=5000
+ENV PORT=8090
 ENV DATABASE_URL=/data/db.sqlite
 ENV STORAGE_PATH=/data/storage
 
@@ -69,7 +69,7 @@ COPY --from=frontend-builder /usr/src/app/apps/web/dist ./apps/api/public
 RUN mkdir -p /data/storage
 
 # Expose port
-EXPOSE 5000
+EXPOSE 8090
 
 # Use dumb-init for proper signal handling (PID 1)
 ENTRYPOINT ["/usr/bin/dumb-init", "--"]

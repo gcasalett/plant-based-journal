@@ -8,7 +8,7 @@ SproutJournal is a local-first web application designed to track plant growth, c
 
 ```mermaid
 graph TD
-    Client[React SPA - Port 3000] -->|Proxied Requests /api| Express[Express API - Port 5000]
+    Client[React SPA - Port 8091] -->|Proxied Requests /api| Express[Express API - Port 8090]
     Client -->|Static Uploads /uploads| Express
     Express -->|Drizzle ORM / LibSQL| DB[(SQLite Database - WAL Mode)]
     Express -->|Multer Engine| Storage[(Local Disk - /data/storage)]
@@ -104,8 +104,8 @@ The database consists of three linked tables with Cascade Deletes active:
    npm run dev
    ```
 4. **Access the App**:
-   * Open **`http://localhost:3000`** in your browser to interact with the frontend.
-   * The API runs on `http://localhost:5000` (requests are proxied automatically).
+   * Open **`http://localhost:8091`** in your browser to interact with the frontend.
+   * The API runs on `http://localhost:8090` (requests are proxied automatically).
 
 ---
 
@@ -121,4 +121,4 @@ The database consists of three linked tables with Cascade Deletes active:
    * **Database**: Persisted at `./data/db.sqlite` on the host.
    * **Images**: Saved at `./data/storage/` on the host.
 3. **Access the App**:
-   Navigate to **`http://localhost:5000`** where the Express API serves both the backend endpoints and the production-compiled static React assets.
+   Navigate to **`http://localhost:8090`** where the Express API serves both the backend endpoints and the production-compiled static React assets.

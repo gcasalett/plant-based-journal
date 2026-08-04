@@ -13,7 +13,7 @@ import { plants, journalEntries, entryImages } from './db/schema';
 import { eq, desc } from 'drizzle-orm';
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8090;
 
 // Resolve paths
 const storagePath = process.env.STORAGE_PATH || path.join(__dirname, '../../../../data/storage');
