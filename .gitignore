@@ -1,0 +1,34 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Build directories
+dist/
+**/dist/
+apps/api/public/
+
+# Local databases and WAL files
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+
+# Uploaded images / storage
+data/storage/*
+!data/storage/.gitkeep
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE configurations and system files
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

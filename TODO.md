@@ -1,0 +1,8 @@
+- Make images not cropped, and allow for opening them full size (lightbox?)
+- Multiple gardens/collections
+- Grid view of all images under one plant
+- Last updated
+- Plant birthday
+- Filtering 
+- Direct search within collections (or entire list)
+- 
