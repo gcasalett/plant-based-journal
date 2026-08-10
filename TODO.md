@@ -5,4 +5,6 @@
 - Plant birthday
 - Filtering 
 - Direct search within collections (or entire list)
+- Ability to change log date (pre and post posting)
+- How do we create thumbnails? (to center middle)
 - 
